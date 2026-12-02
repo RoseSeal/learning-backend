@@ -75,13 +75,14 @@ Console 按记录栏给出建议标记，提交前可改。
 - [r] 3670. 没有公共位的整数最大乘积 [Medium]
 - [x] 3665. 统计镜子反射路径数目 [Medium]
 - [x/r] 3660. 跳跃游戏 IX [Medium]
-- [x/r] 3685. 含上限元素的子序列和 [Medium]
+- [x] 3685. 含上限元素的子序列和 [Medium]
 - [x/r] 3690. 拆分合并数组 [Medium]
 - [x] 3654. 删除可整除和后的最小数组和 [Medium]
 - [x/r] 3651. 带传送的最小路径成本 [Hard]
 - [x] 3650. 边反转的最小路径总成本 [Medium]
 - [x] 3645. 最优激活顺序得到的最大总和 [Medium]
 - [x] 3639. 变为活跃状态的最小时间 [Medium]
+- [r] 3629. 通过质数传送到达终点的最少跳跃次数 [Medium]
 
 # ============== Round 1 · Union-Find [Phase: NEW] ==============
 
@@ -296,6 +297,7 @@ Java 后端八股的实际落地。配合 JUC 知识体系一起复习。
 - [ ] 3825. longest-strictly-increasing-subsequence-with-non-zero-bitwise-and [r]（陌生题，Medium）
 - [ ] 3756. concatenate-non-zero-digits-and-multiply-by-sum-ii [r]（陌生题，Medium）
 - [ ] 3670. 没有公共位的整数最大乘积 [r]（陌生题，Medium）
+- [ ] 3629. 通过质数传送到达终点的最少跳跃次数 [r]（陌生题，Medium）
 
 ## 新轮 [x/r]
 
@@ -335,7 +337,6 @@ Java 后端八股的实际落地。配合 JUC 知识体系一起复习。
 - [ ] 3710. Maximum Partition Factor [x/r]（陌生题，Hard）
 - [ ] 3703. 移除K-平衡子字符串 [x/r]（陌生题，Medium）
 - [ ] 3660. 跳跃游戏 IX [x/r]（陌生题，Medium）
-- [ ] 3685. 含上限元素的子序列和 [x/r]（陌生题，Medium）
 - [ ] 3690. 拆分合并数组 [x/r]（陌生题，Medium）
 - [ ] 3651. 带传送的最小路径成本 [x/r]（陌生题，Hard）
 
