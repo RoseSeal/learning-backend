@@ -83,6 +83,7 @@ Console 按记录栏给出建议标记，提交前可改。
 - [x] 3645. 最优激活顺序得到的最大总和 [Medium]
 - [x] 3639. 变为活跃状态的最小时间 [Medium]
 - [r] 3629. 通过质数传送到达终点的最少跳跃次数 [Medium]
+- [r] 3624. 位计数深度为 K 的整数数目 II [Hard]
 
 # ============== Round 1 · Union-Find [Phase: NEW] ==============
 
@@ -298,6 +299,7 @@ Java 后端八股的实际落地。配合 JUC 知识体系一起复习。
 - [ ] 3756. concatenate-non-zero-digits-and-multiply-by-sum-ii [r]（陌生题，Medium）
 - [ ] 3670. 没有公共位的整数最大乘积 [r]（陌生题，Medium）
 - [ ] 3629. 通过质数传送到达终点的最少跳跃次数 [r]（陌生题，Medium）
+- [ ] 3624. 位计数深度为 K 的整数数目 II [r]（陌生题，Hard）
 
 ## 新轮 [x/r]
 
